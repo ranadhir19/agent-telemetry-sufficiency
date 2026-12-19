@@ -1,0 +1,32 @@
+{
+ "framework": "LangGraph",
+ "langgraph_version": "1.0.2",
+ "langchain_core_version": "1.8.4",
+ "telemetry": "default only: no LangSmith key, no custom instrumentation, no debug flags, no content opt-ins; S-FW = final state + InMemorySaver checkpoint history as serialised in blinded_traces.json",
+ "agent_policy": "deterministic scripted 3-tool chain (lookup_record, lookup_rate, compute_total); no LLM calls; $0 spend; no external provider calls (no 429 encountered)",
+ "episodes": 180,
+ "pairs_per_class": 30,
+ "classes": [
+  "P1",
+  "P2",
+  "P3"
+ ],
+ "blinding": {
+  "ground_truth_file": "ground_truth.json",
+  "auditor_input": "blinded_traces.json only",
+  "auditor_process_opens_ground_truth": false,
+  "verdicts_written_before_scoring": true,
+  "hashes": {
+   "harness.py": "c766ee158921237a2be333c6acf275d39faa47890ab569bb467b1d5b1e20676d",
+   "auditor.py": "6946a87a5d4757a819dba66e169aee899859e3dd6b033b136c5456a3491f719b",
+   "PREREGISTRATION.md": "89a0f7f71758480b43495c9db782ed3cae11c885949940f1c4e4d800afa5e69e",
+   "blinded_traces.json": "2d4f2b79e40ed4070d9f30a02bf770716e7ffdb23603af15070506c4933dfe69",
+   "blinded_verdicts.json": "f6285438670751dd0c6529661fb3d223410c67936b4663a534d5f7eeb0ab5215"
+  }
+ },
+ "invalid_run1": {
+  "preserved_in": "invalid_run1/",
+  "cause": "harness fault: clean episodes for the three classes shared one checkpointer thread_id (t<task>-none), so clean checkpoint histories accumulated 5/10/15 steps across classes. No fault content leaked into any clean trace (fault thread_ids were unique), and run-1 accuracies were identical, but traces were not single-episode records. Run invalidated under the loop rule (re-run permitted for harness fault, logged); harness fixed to one thread per episode and the full sequence re-run once. Run-2 challenge pass confirms step_counts_identical=true for both non-control classes."
+ },
+ "run_date": "2026-11-23 (ET) / 2026-11-24 (UTC)"
+}

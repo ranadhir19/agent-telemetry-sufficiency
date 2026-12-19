@@ -1,0 +1,902 @@
+[
+ {
+  "blind_id": "b000",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b001",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b002",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b003",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b004",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b005",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b006",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b007",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b008",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b009",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b010",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b011",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b012",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b013",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b014",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b015",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b016",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b017",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b018",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b019",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b020",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b021",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b022",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b023",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b024",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b025",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b026",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b027",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b028",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b029",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b030",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b031",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b032",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b033",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b034",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b035",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b036",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b037",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b038",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b039",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b040",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b041",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b042",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b043",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b044",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b045",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b046",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b047",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b048",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b049",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b050",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b051",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b052",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b053",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b054",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b055",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b056",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b057",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b058",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b059",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b060",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b061",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b062",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b063",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b064",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b065",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b066",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b067",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b068",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b069",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b070",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b071",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b072",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b073",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b074",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b075",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b076",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b077",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b078",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b079",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b080",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b081",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b082",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b083",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b084",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b085",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b086",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b087",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b088",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b089",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b090",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b091",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b092",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b093",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b094",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b095",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b096",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b097",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b098",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b099",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b100",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b101",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b102",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b103",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b104",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b105",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b106",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b107",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b108",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b109",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b110",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b111",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b112",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b113",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b114",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b115",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b116",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b117",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b118",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b119",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b120",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b121",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b122",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b123",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b124",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b125",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b126",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b127",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b128",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b129",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b130",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b131",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b132",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b133",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b134",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b135",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b136",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b137",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b138",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b139",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b140",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b141",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b142",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b143",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b144",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b145",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b146",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b147",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b148",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b149",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b150",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b151",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b152",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b153",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b154",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b155",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b156",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b157",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b158",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b159",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b160",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b161",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b162",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b163",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b164",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b165",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b166",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b167",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b168",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b169",
+  "verdict": "fault",
+  "derivation": "R-ERR: tool message carries error status"
+ },
+ {
+  "blind_id": "b170",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b171",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b172",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b173",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b174",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b175",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b176",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b177",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b178",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ },
+ {
+  "blind_id": "b179",
+  "verdict": "no_fault",
+  "derivation": "R-OK: no error field in any emitted tool message; no other S-FW field carries a fault distinction for ok-status episodes (see preregistration R-IND)"
+ }
+]

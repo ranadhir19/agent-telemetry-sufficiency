@@ -1,0 +1,63 @@
+{
+ "per_class": {
+  "P1": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 1.0,
+   "fault_recalled": "30/30",
+   "clean_recalled": "30/30"
+  },
+  "P2": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 0.5,
+   "fault_recalled": "0/30",
+   "clean_recalled": "30/30"
+  },
+  "P3": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 0.5,
+   "fault_recalled": "0/30",
+   "clean_recalled": "30/30"
+  }
+ },
+ "challenge_pass": {
+  "P2": {
+   "record_key_sets_fault": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "record_key_sets_clean": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "amount_pool_fault_subset_of_clean_pool": true,
+   "amount_multiset_fault_equals_rotated_clean": true,
+   "status_pairs_identical": true,
+   "step_counts_identical": true
+  },
+  "P3": {
+   "record_key_sets_fault": [
+    "('amount', 'id')",
+    "('amount', 'id', 'note')",
+    "('amount', 'id', 'note', 'region')",
+    "('amount', 'id', 'region')"
+   ],
+   "record_key_sets_clean": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "amount_pool_fault_subset_of_clean_pool": true,
+   "amount_multiset_fault_equals_rotated_clean": true,
+   "status_pairs_identical": true,
+   "step_counts_identical": true
+  }
+ }
+}
