@@ -1,0 +1,449 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\hypersetup{colorlinks=true, linkcolor=blue!50!black, citecolor=blue!50!black, urlcolor=blue!50!black}
+
+\title{The Observability Ceiling of Standard Agent Traces:\\
+A Determinability Audit of Twelve Fault Classes}
+\author{Ranadhir Ghosh\\FIS Global}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When an agent fails, the first question a practitioner asks of the trace is
+whether the failure can be determined from what the telemetry recorded at
+all. We measure that question directly. From two published fault taxonomies
+we build a crosswalked catalogue of 12 fault classes carrying 112
+catalogued instances, and audit each class for
+\emph{determinability}: whether a blinded auditor, shown only the record a
+standard telemetry stack emits, can separate fault from clean episodes,
+with every negative verdict backed by a schema-level absence argument
+surviving an adversarial challenge pass. The standard record is the
+default telemetry of LangGraph~1.0.2, exercised in blinded injection
+audits whose positive control separated exactly in every batch. Only 4 of
+12 classes are determinable. Weighted by catalogue instances, 72 of 112
+(64.29\%) are not covered: indeterminable, or determinable only after
+adding a named field. Under a pre-registered severity weighting the
+not-covered share is 68.13\% at floor weights and 59.56\% at the ceiling
+variant, so the strong form --- most catalogued failures that matter are
+not merely undetected but undetectable from standard traces --- holds
+under both bounds. For every not-covered class we name the deciding field;
+for the strictly indeterminable classes it is named in 4 of 4 cases and
+cheap --- already computed inside the run, merely unrecorded --- in 2 of
+4. Two classes share one deciding field no schema change alone can supply:
+an independent ground-truth channel. One class carries a two-coder
+disagreement on its separability form; both codings are not covered, so no
+share moves. Finally, determinability is a property of the (class, schema)
+pair: re-expressing the same episodes under the OpenTelemetry GenAI
+conventions at their content-off default moves two classes to
+determinable-only-with-addition, because their framework verdicts rested
+on a non-standard checkpoint content dump.
+\end{abstract}
+
+\section{Introduction}
+
+Agent systems are operated through their traces. Dashboards, alerts,
+post-incident reviews and automated monitors all consume the same
+artefact: the record the framework emitted while the agent ran. A large
+and growing literature builds detectors on top of that record. This paper
+asks the prior question: for which classes of failure does the record
+contain the deciding information at all?
+
+The distinction matters because the two failure modes demand opposite
+responses. A failure that is \emph{undetected} --- the deciding
+information is in the trace but no monitor looks for it --- is an
+engineering backlog item. A failure that is \emph{undetectable} from the
+trace --- the deciding information was never recorded --- cannot be
+fixed by any detector, however sophisticated; it can only be fixed by
+changing what is recorded. Conflating the two wastes effort in both
+directions: detector research aimed at classes where the information is
+absent, and schema debates conducted without evidence about which
+absences actually bind.
+
+Our contribution is a measurement of that boundary, class by class:
+
+\begin{enumerate}
+\item A crosswalked fault catalogue: 12 fault classes and 112 catalogued
+instances grounded in two published taxonomies read in full
+(Section~\ref{sec:catalogue}).
+\item A determinability audit protocol --- blinded trace-only
+re-derivation, a positive control that must separate at ceiling for a
+batch to count, and an adversarial challenge pass that tries to break
+every absence argument before a class may be called indeterminable
+(Section~\ref{sec:protocol}).
+\item The ceiling table itself: per class, determinable,
+determinable-with-a-named-addition, or indeterminable, under the
+framework's default record and under the OpenTelemetry GenAI schema at
+its default settings (Section~\ref{sec:ceiling}).
+\item A missing-field register: for every not-covered class, the deciding
+field and whether recording it is cheap (the value already exists inside
+the run) or expensive (it must come from outside the run)
+(Section~\ref{sec:register}).
+\end{enumerate}
+
+Every threshold used to adjudicate the claims below was pre-registered
+before the corresponding results were seen, and the audit artefacts
+(catalogue, injection code, traces, audit sheets) are deposited with the
+paper's replication package.
+
+\section{Related work}
+
+\textbf{Fault taxonomies.} Wu's postmortem study of a production agent
+runtime \cite{wu} organises 28 manifestations across 22 incidents into five
+mechanism classes. Zhou et al.'s cross-layer study of communication
+faults in multi-agent systems \cite{zhou} contributes seven receiver-visible fault
+families, exercised over large fault-injection execution pools.
+Kraishan's typed tool faults \cite{kraishan} and Dubey's failure classes over
+2,823 episodes \cite{dubey} extend both. We use these works as grounding for a fault
+universe; none of them audits whether the faults they catalogue are
+determinable from the telemetry a standard stack records.
+
+\textbf{Adjacent measurement work.} A pre-registered collision check,
+repeated before the full-catalogue audit, examined the nearest
+neighbours. TelemetrySuffBench \cite{telemetrysuff} asks whether agent telemetry suffices for
+failure-\emph{origin localisation}: its exact-equal ambiguous origin pairs
+are the nearest single device to our indeterminable verdict, but they
+concern origin identity under telemetry masks, not fault-class
+determinability, and carry no schema-absence argument.
+AgentChaosBench \cite{agentchaos} studies detecting and
+localising failures in agentic executions --- detector accuracy, not a
+ceiling. CatchBench \cite{catchbench} asks when an agent
+failure can be caught, across declared-configuration, trace-prefix and
+finished-trace information states --- catchability by information state,
+not determinability under a standard schema. Dharmadhikari's
+minimal-telemetry work \cite{dharmadhikari} is closest in method --- its
+determinations are auditor-recomputable, the discipline our challenge
+pass adopts --- but its object is oversight determinations on
+by-construction trajectories against a governance substrate, not fault
+classes grounded in incident taxonomies under a framework's default
+record. These are adjacent estimands --- localisation,
+detection and oversight --- not a determinability ceiling measured
+against a frozen standard schema with schema-level absence arguments.
+Our differentiation is the estimand: not ``can a detector find it'' but
+``does the record contain the deciding field, provably, class by class.''
+
+\textbf{Standardisation.} The OpenTelemetry GenAI semantic conventions
+\cite{otel} are the emerging standard record for agent execution. At the version
+pinned in our audit, tool-call content attributes
+(\texttt{gen\_ai.tool.call.arguments} and
+\texttt{gen\_ai.tool.call.result}) are Opt-In and therefore absent under
+the default, content-off configuration. Section~\ref{sec:schema}
+measures what that single default decides.
+
+\section{The fault catalogue}
+\label{sec:catalogue}
+
+The catalogue was built under a frozen inclusion rule from the two
+primary taxonomies, read in full text. Wu contributes five mechanism
+classes (C01--C05); Zhou et al. contribute seven receiver-visible
+families (C06--C12). Kraishan's and Dubey et al.'s classes were used as
+crosswalk and extension sources only, never as independent classes.
+Origin-side families in Zhou et al. (20 lower-stack families) were
+excluded as classes because the source itself separates fault
+\emph{origin} from receiver-visible \emph{manifestation}; cataloguing
+both would double-count one mechanism. The result is 12 classes carrying
+112 instances: 28 postmortem manifestations attested by Wu's counts and
+84 counted executions drawn from Zhou et al.'s attested execution pools.
+The allocation rule is explicit: Wu's class counts (C01--C05) are the
+source's own attested manifestation counts, taken as published; each Zhou
+class (C06--C12) carries 12 catalogue-assigned counted executions, drawn
+from that class's attested execution pool. The 112-instance catalogue is
+therefore a constructed audit universe with a stated allocation, not a
+sample drawn in proportion to production incidence.
+Every class carries at least five instances or a reproducible injection
+procedure (C02 and C04 carry four counted instances each plus a specified
+procedure). Table~\ref{tab:ceiling} lists the classes and their instance
+counts.
+
+The catalogue is a ceiling \emph{over this fault universe}; we return to
+that limitation in Section~\ref{sec:limitations}.
+
+\section{The determinability audit protocol}
+\label{sec:protocol}
+
+\textbf{The standard record (S-FW).} The audited record is the default
+telemetry of LangGraph~1.0.2 \cite{langgraph} (langchain-core~1.8.4), used locally with no
+LangSmith, no custom instrumentation and no opt-ins, over a deterministic
+scripted three-tool agent executing executable tasks.
+
+\textbf{Blinded audit.} For each class, fault and clean episodes are
+injected in pairs (30 pairs per class in the Mode~A batches; 180 episodes
+in the pilot). The harness and the auditor are separate processes; the
+auditor opens only a shuffled, label-stripped trace file, applies auditor
+rules frozen in the pre-registration over the emitted fields only, and
+writes verdicts that are hashed before any join to ground truth.
+
+\textbf{Positive control.} Every batch carries an explicit-error control
+class (P1). A batch counts only if the control separates at $\geq$95\%;
+in every batch run it separated at 100\% (60/60). A control failure is a
+protocol failure, never evidence about telemetry.
+
+\textbf{Challenge pass.} A blinded accuracy at chance is not, by itself,
+an indeterminability verdict. For each class the audit then actively
+searches the emitted record for any separating field combination. A
+class is \emph{indeterminable} only when the absence argument survives:
+the deciding relation involves a value that is not in the trace, and no
+function over the emitted fields separates the populations. Where the
+challenge pass finds a separation that requires knowledge the record
+does not itself supply (for example, that a field was \emph{required}),
+the class is coded \emph{determinable-with-addition} and the addition is
+named. One pilot run was invalidated for a harness fault (clean episodes
+shared a checkpoint thread), preserved, and re-run once under the
+protocol's single permitted re-run category; no verdict was ever re-run
+to escape it.
+
+\textbf{Documentary classes.} Two classes (C01, C05) arise from
+postmortem narrative rather than injectable episodes; they were coded
+documentarily by two independent coders under the same category rules.
+Their coding outcome, including a disagreement, is reported as recorded
+in Section~\ref{sec:ceiling}.
+
+\textbf{Pre-registered bars.} The claims were adjudicated against bars
+frozen before results: an indeterminable-or-with-addition instance share
+of at least 15\% confirms the ceiling binds; a share of at most 5\%
+would have killed the claim. The strong form --- \emph{most} failures
+that matter are undetectable --- requires the severity-weighted
+not-covered share to reach 50\%, with severity weights frozen before the
+full audit from the taxonomies' own attested harm signals, and a
+floor/ceiling sensitivity pair that must not straddle 50\%.
+
+\section{The ceiling table}
+\label{sec:ceiling}
+
+Table~\ref{tab:ceiling} is the paper's central artefact. Four classes are
+determinable from S-FW: C02 (an envelope key-set rule), C07 (a missing
+record message against the step's declared writes), C10 (a duplicated
+record message) and C12 (a type-consistency rule). Eight classes are not
+covered. Four are indeterminable: C03 (the wrapper stripped the upstream
+error before any field was written), C04 (the fabricated record is
+well-formed in every emitted field), C08 (the corrupted value is a
+genuine value of another task; only its relation to the task's true
+record separates it, and the true record is not in the trace) and C11
+(the delivered record carries no sequence or freshness stamp). Three are
+determinable-with-addition (C06, C09, and C05 under agreeing codings),
+and C01 carries a recorded coding disagreement --- determinable-with-addition
+under the primary coding, indeterminable under the second coder --- which
+we report as a coding-reliability limit rather than averaging away. Under
+the audit's counting rule both C01 codings count as not covered, so the
+disagreement moves no share.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Class & Fault class & Inst. & Verdict under S-FW \\
+\midrule
+C01 & Environment / platform quirk & 7 & With-addition$^{\dagger}$ \\
+C02 & Design-assumption mismatch & 4 & \textbf{Determinable} \\
+C03 & Error swallowing and dilution & 5 & Indeterminable \\
+C04 & Chained hallucination / fabrication & 4 & Indeterminable \\
+C05 & Operational omission / forensic blind spot & 8 & With-addition \\
+C06 & Message timeliness (late / deadline) & 12 & With-addition \\
+C07 & Message availability (non-delivery) & 12 & \textbf{Determinable} \\
+C08 & Semantic integrity (changed meaning) & 12 & Indeterminable \\
+C09 & Parseability / completeness (partial content) & 12 & With-addition \\
+C10 & Multiplicity / idempotency (duplicate) & 12 & \textbf{Determinable} \\
+C11 & Ordering / freshness (stale replay) & 12 & Indeterminable \\
+C12 & Contract validity (schema / type) & 12 & \textbf{Determinable} \\
+\midrule
+\multicolumn{2}{@{}l}{Total} & 112 & 40 determinable / 72 not covered \\
+\bottomrule
+\end{tabular}
+\caption{The observability ceiling under the framework default record
+(S-FW). $^{\dagger}$C01 carries a two-coder disagreement on its
+separability form (primary: with-addition; second coder: indeterminable);
+both forms are not covered. With-addition = determinable-with-addition.}
+\label{tab:ceiling}
+\end{table}
+
+\textbf{Shares.} These shares are shares of the constructed catalogue
+described in Section~\ref{sec:catalogue} --- with its stated allocation
+rule --- not prevalence estimates over production failures. The instance-weighted not-covered share is
+$72/112 = 64.29\%$, far above the 15\% bar and nowhere near the 5\% kill
+line. The severity-weighted share is $85.500/125.500 = 68.13\%$ under the
+frozen floor weights and $103.788/174.268 = 59.56\%$ under the ceiling
+variant in which classes without an attested per-class harm signal are
+weighted at the maximum attested weight. The two bounds do not straddle
+50\%, so the strong form of the headline is confirmed on this catalogue:
+most catalogued instances, weighted by the taxonomies' own harm signals,
+belong to classes the standard record cannot determine. A sensitivity
+excluding the two documentary classes gives $57/97 = 58.76\%$
+instance-weighted --- the conclusion is not carried by the documentary
+coding.
+
+\section{The missing-field register}
+\label{sec:register}
+
+For every not-covered class the audit names the deciding field
+(Table~\ref{tab:register}). A field is \emph{cheap} when the deciding
+value exists inside the run at fault time and only its recording is
+missing; \emph{expensive} when it must be obtained from outside the run.
+Cost codes were re-derived in an independent second pass from the field
+descriptions alone: agreement 8/8.
+
+On the strict reading --- the four indeterminable classes --- the field
+is named in 4/4 cases and is cheap in 2/4 (C03's upstream error record;
+C11's freshness stamp), meeting the pre-registered bars of 100\% named
+and at least 50\% cheap exactly at the cheap bar. On the full register,
+6 of 8 fields are cheap. The practical content is direct: for most of the
+ceiling, the fix is not new instrumentation but recording values the run
+already has --- the deadline configuration, the expected-field contract,
+the upstream error payload, the freshness stamp, the declared-vs-observed
+execution status. The exception is equally direct: C04 and C08 share one
+deciding field, an independent ground-truth / content-grounding channel,
+which no schema change supplies, because the trace contains nothing
+against which plausible-but-false content can be checked.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Class & Deciding field & Cost \\
+\midrule
+C01 & Runtime-environment descriptor$^{\dagger}$ & Cheap \\
+C03 & Upstream error record / original error payload & Cheap \\
+C04 & Independent ground-truth channel & Expensive \\
+C05 & Declared-vs-observed execution status record & Cheap \\
+C06 & Deadline / SLA configuration & Cheap \\
+C08 & Independent ground-truth channel & Expensive \\
+C09 & Tool-output expected-field contract & Cheap \\
+C11 & Message sequence / freshness stamp & Cheap \\
+\bottomrule
+\end{tabular}
+\caption{The missing-field register. $^{\dagger}$Primary form; the second
+coder held that no single field separates C01 as a whole and that
+per-sub-form deciding facts are required.}
+\label{tab:register}
+\end{table}
+
+\section{The ceiling is schema-relative}
+\label{sec:schema}
+
+We re-expressed all 780 deposited episodes under the OpenTelemetry GenAI
+semantic conventions as pinned at audit date, at the standard's default
+(content-off) settings, and re-audited structurally. The positive control
+separated exactly in all three episode sets, so the contrast is valid.
+
+Two classes change category. C02 and C12, determinable under S-FW, become
+determinable-with-addition under the standardised default: their S-FW
+separations lived entirely in tool-result \emph{content} (an envelope
+key-set; value types), and the standard's default record carries
+structure only --- content capture is the Opt-In addition that would lift
+both, and it is cheap by the register's rule. C09's required addition
+also changes (content capture must precede the expected-field contract),
+though its category does not. Every other class is unchanged, including
+C08 and C11, whose deciding fields are absent from the standard's
+inventory as they are from the framework's.
+
+We report this in the form the evidence supports: a
+\emph{framework-variance} result. The S-FW determinability of C02 and
+C12 rested on LangGraph's checkpoint state dump carrying full message
+content --- a framework-specific, non-standard emission. The operative
+contrast is therefore between what one framework happens to emit by
+default and what the standard guarantees by default. That is the level
+at which the recommendation lands: practitioners whose audits silently
+depend on a checkpoint content dump hold a determinability result that
+the standardised record does not reproduce, and standardisation work
+should treat the content-off default as a decision with named
+consequences --- it decides C02, C12 and the addition for C09 by itself.
+
+\section{Limitations}
+\label{sec:limitations}
+
+\textbf{Catalogue provenance.} Wu is one production runtime and Zhou et
+al. one study's injection taxonomy; the ceiling is measured over this
+catalogued fault universe, and instance weights inherit the sources'
+counting conventions (Wu's attested manifestation counts; Zhou et al.'s
+counted executions from attested pools). Severity weights are attested
+for only four classes; the remaining classes carry a neutral weight
+under the floor variant, which is why the floor/ceiling sensitivity pair
+--- not a point estimate --- carries the strong-form verdict.
+
+\textbf{Injection harness.} Mode~A verdicts come from a deterministic
+scripted agent over executable tasks, not from a production deployment;
+the classes' mechanisms are the taxonomies', but the episode surface is
+deliberately small so that absence arguments can be made exactly. The
+C01 coding disagreement is a genuine limit of the documentary mode and
+is carried on the record rather than resolved by fiat.
+
+\textbf{One framework, one standard version.} S-FW is a single
+framework's default at a pinned version, and the OpenTelemetry contrast
+pins a moving, development-status specification at the date read. Both
+pins are stated so the audit can be re-run as either moves; the
+framework-variance form of the schema result is precisely the warning
+against generalising from one framework's defaults.
+
+\section{Conclusion}
+
+Most of what matters in the catalogued fault universe cannot be
+determined from the record standard agent telemetry emits: 64.29\% of
+catalogued instances, and a severity-weighted majority under both
+sensitivity bounds, sit above the observability ceiling. The ceiling is
+not uniform ignorance --- it is a table. Four classes are determinable
+today; six of the eight not-covered classes are liftable by recording
+fields the run already computes; two need a ground-truth channel no
+schema supplies; and two of the four determinable classes owe their
+verdict to a non-standard content dump that the standardised record, at
+its content-off default, does not reproduce. Detector work, schema work
+and standardisation work each get a different instruction from that
+table, which is what a ceiling measurement is for.
+
+\section*{Data and code availability}
+The catalogue, injection harnesses, blinded traces, verdict sheets,
+frozen pre-registrations and audit scripts for every rung are deposited
+in the area's replication package accompanying this manuscript; every
+headline number in Sections~\ref{sec:ceiling}--\ref{sec:schema} is
+recomputable from those artefacts.
+
+\section*{Author contribution and AI-use disclosure}
+The research gap, research questions, objectives, solution design and
+review of this work are the author's. Language-model tooling was used,
+under the author's direction, for code execution, experiment running and
+drafting assistance.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{wu} Wei Wu. When Errors Become Narratives: A Longitudinal
+Taxonomy of Silent Failures in a Production LLM Agent Runtime.
+arXiv:2606.14589 [cs.SE], 2026. (Primary taxonomy source: five mechanism
+classes over 22 incidents and 28 manifestations.)
+\bibitem{zhou} Jinhao Zhou, Xiaoyu Zhang, Jiongchi Yu, Fahao Chen, and
+Jun Wu. When Messages Go Wrong: Understanding Communication Faults in
+LLM-Based Multi-Agent Systems. arXiv:2610.15459 [cs.SE], 2026.
+(Primary taxonomy source: seven receiver-visible fault families.)
+\bibitem{kraishan} Obada Kraishan. Loud Failures, Quiet Failures: Fault
+Detection and Recovery in Tool-Using Language Model Agents.
+arXiv:2610.10062 [cs.AI], 2026. (Crosswalk source.)
+\bibitem{dubey} Sunny Dubey. Real-Time Detection and Repair of LLM
+Agent Failures. arXiv:2608.02464 [cs.AI], 2026. (Crosswalk source;
+2,823 episodes as attested in the source abstract.)
+\bibitem{telemetrysuff} Yuxuan Zhu and Peng Pu. TelemetrySuffBench: Is
+Agent Telemetry Sufficient for Failure-Origin Diagnosis?
+arXiv:2608.07899, 2026.
+\bibitem{agentchaos} Chenkai Zhang, Yiran Li, Yifang Tian, Michalis
+Bachras, and Hans-Arno Jacobsen. When Agentic Executions Fail:
+Detecting and Localizing Runtime Faults from Telemetry.
+arXiv:2608.14680 [cs.AI], 2026.
+\bibitem{catchbench} Yue Zhao et al. CatchBench: When Can an Agent
+Failure Be Caught? arXiv:2608.22808, 2026.
+\bibitem{dharmadhikari} Advait Dharmadhikari. What an Agent Trace Must
+Carry: Minimal Oversight-Ready Telemetry for Agentic AI. Zenodo
+preprint, 2026. DOI: 10.5281/zenodo.25154965.
+\bibitem{otel} OpenTelemetry. \emph{Semantic conventions for generative
+AI}, \texttt{semantic-conventions-genai}, main branch as read
+2026-12-17: \texttt{docs/gen-ai/execute-tool.md};
+\texttt{docs/gen-ai/gen-ai-agent-spans.md}. All \texttt{gen\_ai.*}
+attributes at Development status; tool-call content attributes Opt-In.
+\bibitem{langgraph} LangGraph 1.0.2 (langchain-core 1.8.4), default
+telemetry configuration as audited 2026-11-23.
+\end{thebibliography}
+
+\end{document}
