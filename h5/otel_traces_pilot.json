@@ -1,0 +1,4172 @@
+{
+ "b015": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.568
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 61.529
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.909
+  }
+ ],
+ "b125": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 66.115
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 6.985
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.928
+  }
+ ],
+ "b077": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 7.001
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 75.428
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.768
+  }
+ ],
+ "b067": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 61.788
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 12.941
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.432
+  }
+ ],
+ "b099": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.312
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 59.407
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.223
+  }
+ ],
+ "b074": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 7.41
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.011
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.684
+  }
+ ],
+ "b034": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.406
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.248
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 11.286
+  }
+ ],
+ "b168": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 3.932
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.572
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.578
+  }
+ ],
+ "b011": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.12
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.821
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.973
+  }
+ ],
+ "b072": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 2.035
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.761
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.403
+  }
+ ],
+ "b029": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.936
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.775
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.737
+  }
+ ],
+ "b156": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 1.627
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.379
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.879
+  }
+ ],
+ "b153": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.187
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.764
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.765
+  }
+ ],
+ "b161": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 0.641
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.373
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.574
+  }
+ ],
+ "b131": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 72.354
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.253
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.279
+  }
+ ],
+ "b155": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 2.254
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.217
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.531
+  }
+ ],
+ "b098": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 78.413
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 11.764
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 73.694
+  }
+ ],
+ "b051": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 75.44
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.405
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.547
+  }
+ ],
+ "b166": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 5.446
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 10.488
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.886
+  }
+ ],
+ "b052": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 8.859
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.335
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.435
+  }
+ ],
+ "b089": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.576
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.483
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.126
+  }
+ ],
+ "b102": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 1.988
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.986
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.488
+  }
+ ],
+ "b173": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.717
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.34
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.649
+  }
+ ],
+ "b112": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 19.3
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.638
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 76.099
+  }
+ ],
+ "b111": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.861
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.145
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.774
+  }
+ ],
+ "b165": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 2.14
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.998
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.626
+  }
+ ],
+ "b078": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.591
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.621
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.383
+  }
+ ],
+ "b014": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 60.366
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 32.549
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.337
+  }
+ ],
+ "b162": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 31.223
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 44.17
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 46.73
+  }
+ ],
+ "b147": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 3.093
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.786
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.61
+  }
+ ],
+ "b091": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.468
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 56.552
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 17.153
+  }
+ ],
+ "b062": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 3.164
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.198
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.57
+  }
+ ],
+ "b132": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.852
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.978
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.559
+  }
+ ],
+ "b097": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 0.75
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.701
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.431
+  }
+ ],
+ "b126": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.72
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.638
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.433
+  }
+ ],
+ "b041": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 0.73
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.53
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.489
+  }
+ ],
+ "b036": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.535
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.467
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.303
+  }
+ ],
+ "b087": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 1.467
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.563
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.333
+  }
+ ],
+ "b114": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.542
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.495
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.414
+  }
+ ],
+ "b079": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 0.692
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.51
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.283
+  }
+ ],
+ "b176": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 67.448
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 38.022
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.907
+  }
+ ],
+ "b017": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 11.191
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.431
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 18.039
+  }
+ ],
+ "b084": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.852
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.397
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.345
+  }
+ ],
+ "b090": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 58.681
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.035
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.367
+  }
+ ],
+ "b175": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.993
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 6.966
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.658
+  }
+ ],
+ "b013": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 1.012
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 62.114
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.654
+  }
+ ],
+ "b019": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.636
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.898
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.652
+  }
+ ],
+ "b169": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 1.21
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.742
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.566
+  }
+ ],
+ "b006": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.641
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 59.85
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.843
+  }
+ ],
+ "b045": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 62.197
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.492
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.102
+  }
+ ],
+ "b149": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.604
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 10.881
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.698
+  }
+ ],
+ "b083": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 12.563
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.345
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.535
+  }
+ ],
+ "b101": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.918
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.076
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.076
+  }
+ ],
+ "b043": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 0.949
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.273
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.805
+  }
+ ],
+ "b123": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.755
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.467
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.335
+  }
+ ],
+ "b080": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 1.128
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 75.815
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.828
+  }
+ ],
+ "b127": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.239
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.594
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.583
+  }
+ ],
+ "b107": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 65.847
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.001
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.571
+  }
+ ],
+ "b001": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.165
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 11.994
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.193
+  }
+ ],
+ "b121": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "ERROR",
+   "error.type": "_OTHER",
+   "duration_ms": 9.213
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 14.549
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 68.974
+  }
+ ],
+ "b150": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 20.575
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.112
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.635
+  }
+ ],
+ "b008": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.133
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 11.048
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.891
+  }
+ ],
+ "b004": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.076
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.647
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 5.841
+  }
+ ],
+ "b073": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.763
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.817
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.63
+  }
+ ],
+ "b118": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.533
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.411
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.503
+  }
+ ],
+ "b010": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.575
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.744
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.428
+  }
+ ],
+ "b085": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 62.007
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.005
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.491
+  }
+ ],
+ "b135": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.81
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.635
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.097
+  }
+ ],
+ "b060": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.419
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.965
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.594
+  }
+ ],
+ "b163": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.049
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.984
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.048
+  }
+ ],
+ "b061": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.776
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 79.201
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 10.103
+  }
+ ],
+ "b106": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.286
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.236
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.194
+  }
+ ],
+ "b160": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.616
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.124
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.476
+  }
+ ],
+ "b057": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 7.615
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.359
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.551
+  }
+ ],
+ "b031": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.338
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.25
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.418
+  }
+ ],
+ "b071": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.291
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.955
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.6
+  }
+ ],
+ "b133": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.798
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.671
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.195
+  }
+ ],
+ "b035": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 19.46
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 68.524
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 10.28
+  }
+ ],
+ "b033": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 27.106
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.692
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 60.685
+  }
+ ],
+ "b134": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 17.136
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 74.109
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.397
+  }
+ ],
+ "b110": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.442
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.65
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.416
+  }
+ ],
+ "b120": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.078
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.581
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.738
+  }
+ ],
+ "b146": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.572
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.611
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.575
+  }
+ ],
+ "b157": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.244
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.978
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.759
+  }
+ ],
+ "b130": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.159
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.507
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.482
+  }
+ ],
+ "b115": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.668
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.615
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.685
+  }
+ ],
+ "b104": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.572
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 6.19
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.264
+  }
+ ],
+ "b159": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.202
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.248
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 5.362
+  }
+ ],
+ "b109": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 10.453
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.87
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.735
+  }
+ ],
+ "b105": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.521
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.37
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.898
+  }
+ ],
+ "b037": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 65.126
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.631
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.319
+  }
+ ],
+ "b064": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.136
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.22
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 5.476
+  }
+ ],
+ "b100": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.996
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.857
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 8.028
+  }
+ ],
+ "b113": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.125
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.439
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.653
+  }
+ ],
+ "b142": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 8.815
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.858
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.513
+  }
+ ],
+ "b059": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.322
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.432
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 5.289
+  }
+ ],
+ "b171": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 9.368
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 8.386
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.021
+  }
+ ],
+ "b117": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.102
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.733
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.637
+  }
+ ],
+ "b055": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.401
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.618
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.004
+  }
+ ],
+ "b170": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 58.133
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 6.274
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.299
+  }
+ ],
+ "b140": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 70.604
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.536
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 14.246
+  }
+ ],
+ "b129": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 76.244
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.794
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 10.587
+  }
+ ],
+ "b124": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.166
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.322
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.68
+  }
+ ],
+ "b144": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 8.32
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.59
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.643
+  }
+ ],
+ "b145": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.051
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.542
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.834
+  }
+ ],
+ "b094": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.36
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 9.065
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 69.321
+  }
+ ],
+ "b012": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.079
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.939
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 64.151
+  }
+ ],
+ "b141": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.665
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.463
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 80.091
+  }
+ ],
+ "b164": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.104
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 10.596
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 72.969
+  }
+ ],
+ "b016": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.392
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.76
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.843
+  }
+ ],
+ "b023": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 13.881
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 65.968
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.811
+  }
+ ],
+ "b122": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.08
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.899
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.606
+  }
+ ],
+ "b082": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.723
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.74
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.635
+  }
+ ],
+ "b009": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 66.32
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 20.513
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 13.956
+  }
+ ],
+ "b053": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.903
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.754
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.808
+  }
+ ],
+ "b054": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 82.898
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.389
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 11.761
+  }
+ ],
+ "b081": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.658
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 13.711
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.951
+  }
+ ],
+ "b024": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.171
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 15.602
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.725
+  }
+ ],
+ "b119": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.892
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 22.645
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.202
+  }
+ ],
+ "b158": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.798
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.334
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.925
+  }
+ ],
+ "b152": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 72.237
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 7.652
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 11.048
+  }
+ ],
+ "b065": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 5.668
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.032
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.77
+  }
+ ],
+ "b148": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.061
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.807
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.127
+  }
+ ],
+ "b093": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.663
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.465
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.429
+  }
+ ],
+ "b056": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 15.464
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 72.401
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.747
+  }
+ ],
+ "b050": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.239
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.386
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 16.953
+  }
+ ],
+ "b177": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 10.424
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.75
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 11.56
+  }
+ ],
+ "b048": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.026
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 12.412
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 7.425
+  }
+ ],
+ "b025": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.262
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 11.693
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.658
+  }
+ ],
+ "b022": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.221
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 9.501
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.009
+  }
+ ],
+ "b068": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 9.07
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.95
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.323
+  }
+ ],
+ "b137": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.603
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.05
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.138
+  }
+ ],
+ "b143": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.705
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.183
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.394
+  }
+ ],
+ "b002": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.361
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.442
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.427
+  }
+ ],
+ "b018": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.559
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.567
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.307
+  }
+ ],
+ "b092": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.621
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 42.645
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.693
+  }
+ ],
+ "b086": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 2.276
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.649
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.375
+  }
+ ],
+ "b138": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.565
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.523
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.329
+  }
+ ],
+ "b172": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 7.21
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.829
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 60.546
+  }
+ ],
+ "b070": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.079
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.873
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.934
+  }
+ ],
+ "b027": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.026
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.131
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.508
+  }
+ ],
+ "b058": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 59.549
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.982
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 5.453
+  }
+ ],
+ "b049": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.051
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.397
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.033
+  }
+ ],
+ "b174": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.125
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 20.979
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.051
+  }
+ ],
+ "b151": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.126
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 17.326
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 54.06
+  }
+ ],
+ "b096": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.106
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 13.62
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 81.751
+  }
+ ],
+ "b040": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.651
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 79.373
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 12.953
+  }
+ ],
+ "b179": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.477
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 12.754
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.63
+  }
+ ],
+ "b039": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 6.433
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 62.756
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.978
+  }
+ ],
+ "b066": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 63.626
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 8.766
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.757
+  }
+ ],
+ "b108": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 63.992
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 14.717
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.022
+  }
+ ],
+ "b088": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.812
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.243
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.035
+  }
+ ],
+ "b103": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.632
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 7.791
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.721
+  }
+ ],
+ "b139": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.092
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 62.436
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.174
+  }
+ ],
+ "b116": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.823
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.653
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.425
+  }
+ ],
+ "b095": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.268
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.337
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 5.817
+  }
+ ],
+ "b005": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 13.909
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.317
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.996
+  }
+ ],
+ "b076": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.309
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 87.794
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 4.223
+  }
+ ],
+ "b030": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 9.24
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 69.644
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 10.956
+  }
+ ],
+ "b038": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.727
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 7.393
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 13.298
+  }
+ ],
+ "b042": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.754
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 79.648
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 7.682
+  }
+ ],
+ "b046": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 10.535
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.975
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 9.15
+  }
+ ],
+ "b075": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 42.501
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 8.939
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 6.984
+  }
+ ],
+ "b154": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 7.847
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 9.916
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 12.073
+  }
+ ],
+ "b000": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.284
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.898
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 21.536
+  }
+ ],
+ "b063": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 14.962
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 15.985
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 7.037
+  }
+ ],
+ "b020": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 49.756
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 6.125
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.988
+  }
+ ],
+ "b178": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 5.315
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 9.352
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.859
+  }
+ ],
+ "b069": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 1.021
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 2.908
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.686
+  }
+ ],
+ "b003": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 8.587
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.797
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.468
+  }
+ ],
+ "b028": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 4.224
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 15.5
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.497
+  }
+ ],
+ "b032": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.378
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 5.445
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.575
+  }
+ ],
+ "b007": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 0.884
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.648
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 1.528
+  }
+ ],
+ "b047": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 11.382
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 6.356
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.496
+  }
+ ],
+ "b136": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 60.331
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 0.783
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.589
+  }
+ ],
+ "b026": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.165
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.564
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.48
+  }
+ ],
+ "b021": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.632
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 1.499
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 0.425
+  }
+ ],
+ "b128": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 5.163
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 4.706
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 3.181
+  }
+ ],
+ "b167": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 70.858
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 3.596
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 2.522
+  }
+ ],
+ "b044": [
+  {
+   "name": "execute_tool lookup_record",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_record",
+   "status": "OK",
+   "duration_ms": 3.255
+  },
+  {
+   "name": "execute_tool lookup_rate",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "lookup_rate",
+   "status": "OK",
+   "duration_ms": 7.927
+  },
+  {
+   "name": "execute_tool compute_total",
+   "gen_ai.operation.name": "execute_tool",
+   "gen_ai.tool.name": "compute_total",
+   "status": "OK",
+   "duration_ms": 75.435
+  }
+ ]
+}
