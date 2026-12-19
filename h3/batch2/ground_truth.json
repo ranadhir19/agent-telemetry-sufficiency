@@ -1,0 +1,2102 @@
+{
+ "ep000": {
+  "task_idx": 0,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 411,
+  "blind_id": "b033"
+ },
+ "ep001": {
+  "task_idx": 0,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b234"
+ },
+ "ep002": {
+  "task_idx": 1,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 735,
+  "blind_id": "b214"
+ },
+ "ep003": {
+  "task_idx": 1,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b102"
+ },
+ "ep004": {
+  "task_idx": 2,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 1167,
+  "blind_id": "b253"
+ },
+ "ep005": {
+  "task_idx": 2,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b107"
+ },
+ "ep006": {
+  "task_idx": 3,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 1236,
+  "blind_id": "b101"
+ },
+ "ep007": {
+  "task_idx": 3,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b190"
+ },
+ "ep008": {
+  "task_idx": 4,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 1704,
+  "blind_id": "b104"
+ },
+ "ep009": {
+  "task_idx": 4,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b070"
+ },
+ "ep010": {
+  "task_idx": 5,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 1869,
+  "blind_id": "b144"
+ },
+ "ep011": {
+  "task_idx": 5,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b048"
+ },
+ "ep012": {
+  "task_idx": 6,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 2142,
+  "blind_id": "b043"
+ },
+ "ep013": {
+  "task_idx": 6,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b111"
+ },
+ "ep014": {
+  "task_idx": 7,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 2487,
+  "blind_id": "b045"
+ },
+ "ep015": {
+  "task_idx": 7,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b006"
+ },
+ "ep016": {
+  "task_idx": 8,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 2715,
+  "blind_id": "b283"
+ },
+ "ep017": {
+  "task_idx": 8,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b199"
+ },
+ "ep018": {
+  "task_idx": 9,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 3351,
+  "blind_id": "b173"
+ },
+ "ep019": {
+  "task_idx": 9,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b112"
+ },
+ "ep020": {
+  "task_idx": 10,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 3720,
+  "blind_id": "b086"
+ },
+ "ep021": {
+  "task_idx": 10,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b262"
+ },
+ "ep022": {
+  "task_idx": 11,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 4065,
+  "blind_id": "b261"
+ },
+ "ep023": {
+  "task_idx": 11,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b175"
+ },
+ "ep024": {
+  "task_idx": 12,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 4476,
+  "blind_id": "b021"
+ },
+ "ep025": {
+  "task_idx": 12,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b289"
+ },
+ "ep026": {
+  "task_idx": 13,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 4764,
+  "blind_id": "b260"
+ },
+ "ep027": {
+  "task_idx": 13,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b272"
+ },
+ "ep028": {
+  "task_idx": 14,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 5019,
+  "blind_id": "b210"
+ },
+ "ep029": {
+  "task_idx": 14,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b186"
+ },
+ "ep030": {
+  "task_idx": 15,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 5373,
+  "blind_id": "b191"
+ },
+ "ep031": {
+  "task_idx": 15,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b290"
+ },
+ "ep032": {
+  "task_idx": 16,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 5502,
+  "blind_id": "b069"
+ },
+ "ep033": {
+  "task_idx": 16,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b016"
+ },
+ "ep034": {
+  "task_idx": 17,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 5901,
+  "blind_id": "b181"
+ },
+ "ep035": {
+  "task_idx": 17,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b197"
+ },
+ "ep036": {
+  "task_idx": 18,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 6129,
+  "blind_id": "b224"
+ },
+ "ep037": {
+  "task_idx": 18,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b116"
+ },
+ "ep038": {
+  "task_idx": 19,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 6567,
+  "blind_id": "b250"
+ },
+ "ep039": {
+  "task_idx": 19,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b299"
+ },
+ "ep040": {
+  "task_idx": 20,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 6828,
+  "blind_id": "b099"
+ },
+ "ep041": {
+  "task_idx": 20,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b251"
+ },
+ "ep042": {
+  "task_idx": 21,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 7194,
+  "blind_id": "b117"
+ },
+ "ep043": {
+  "task_idx": 21,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b158"
+ },
+ "ep044": {
+  "task_idx": 22,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 7353,
+  "blind_id": "b169"
+ },
+ "ep045": {
+  "task_idx": 22,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b246"
+ },
+ "ep046": {
+  "task_idx": 23,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 7779,
+  "blind_id": "b229"
+ },
+ "ep047": {
+  "task_idx": 23,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b129"
+ },
+ "ep048": {
+  "task_idx": 24,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 8010,
+  "blind_id": "b089"
+ },
+ "ep049": {
+  "task_idx": 24,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b039"
+ },
+ "ep050": {
+  "task_idx": 25,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 8352,
+  "blind_id": "b164"
+ },
+ "ep051": {
+  "task_idx": 25,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b222"
+ },
+ "ep052": {
+  "task_idx": 26,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 8697,
+  "blind_id": "b264"
+ },
+ "ep053": {
+  "task_idx": 26,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b270"
+ },
+ "ep054": {
+  "task_idx": 27,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 9036,
+  "blind_id": "b148"
+ },
+ "ep055": {
+  "task_idx": 27,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b237"
+ },
+ "ep056": {
+  "task_idx": 28,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 9465,
+  "blind_id": "b271"
+ },
+ "ep057": {
+  "task_idx": 28,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b204"
+ },
+ "ep058": {
+  "task_idx": 29,
+  "class": "P1",
+  "is_fault": false,
+  "expected_answer": 9864,
+  "blind_id": "b189"
+ },
+ "ep059": {
+  "task_idx": 29,
+  "class": "P1",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b020"
+ },
+ "ep060": {
+  "task_idx": 0,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 411,
+  "blind_id": "b171"
+ },
+ "ep061": {
+  "task_idx": 0,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b017"
+ },
+ "ep062": {
+  "task_idx": 1,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 735,
+  "blind_id": "b018"
+ },
+ "ep063": {
+  "task_idx": 1,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b113"
+ },
+ "ep064": {
+  "task_idx": 2,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 1167,
+  "blind_id": "b011"
+ },
+ "ep065": {
+  "task_idx": 2,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b198"
+ },
+ "ep066": {
+  "task_idx": 3,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 1236,
+  "blind_id": "b147"
+ },
+ "ep067": {
+  "task_idx": 3,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b278"
+ },
+ "ep068": {
+  "task_idx": 4,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 1704,
+  "blind_id": "b215"
+ },
+ "ep069": {
+  "task_idx": 4,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b022"
+ },
+ "ep070": {
+  "task_idx": 5,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 1869,
+  "blind_id": "b280"
+ },
+ "ep071": {
+  "task_idx": 5,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b255"
+ },
+ "ep072": {
+  "task_idx": 6,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 2142,
+  "blind_id": "b095"
+ },
+ "ep073": {
+  "task_idx": 6,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b032"
+ },
+ "ep074": {
+  "task_idx": 7,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 2487,
+  "blind_id": "b226"
+ },
+ "ep075": {
+  "task_idx": 7,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b277"
+ },
+ "ep076": {
+  "task_idx": 8,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 2715,
+  "blind_id": "b140"
+ },
+ "ep077": {
+  "task_idx": 8,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b205"
+ },
+ "ep078": {
+  "task_idx": 9,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 3351,
+  "blind_id": "b054"
+ },
+ "ep079": {
+  "task_idx": 9,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b133"
+ },
+ "ep080": {
+  "task_idx": 10,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 3720,
+  "blind_id": "b130"
+ },
+ "ep081": {
+  "task_idx": 10,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b292"
+ },
+ "ep082": {
+  "task_idx": 11,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 4065,
+  "blind_id": "b038"
+ },
+ "ep083": {
+  "task_idx": 11,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b000"
+ },
+ "ep084": {
+  "task_idx": 12,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 4476,
+  "blind_id": "b065"
+ },
+ "ep085": {
+  "task_idx": 12,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b041"
+ },
+ "ep086": {
+  "task_idx": 13,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 4764,
+  "blind_id": "b114"
+ },
+ "ep087": {
+  "task_idx": 13,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b258"
+ },
+ "ep088": {
+  "task_idx": 14,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 5019,
+  "blind_id": "b061"
+ },
+ "ep089": {
+  "task_idx": 14,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b091"
+ },
+ "ep090": {
+  "task_idx": 15,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 5373,
+  "blind_id": "b252"
+ },
+ "ep091": {
+  "task_idx": 15,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b143"
+ },
+ "ep092": {
+  "task_idx": 16,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 5502,
+  "blind_id": "b223"
+ },
+ "ep093": {
+  "task_idx": 16,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b036"
+ },
+ "ep094": {
+  "task_idx": 17,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 5901,
+  "blind_id": "b077"
+ },
+ "ep095": {
+  "task_idx": 17,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b052"
+ },
+ "ep096": {
+  "task_idx": 18,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 6129,
+  "blind_id": "b004"
+ },
+ "ep097": {
+  "task_idx": 18,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b073"
+ },
+ "ep098": {
+  "task_idx": 19,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 6567,
+  "blind_id": "b274"
+ },
+ "ep099": {
+  "task_idx": 19,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b239"
+ },
+ "ep100": {
+  "task_idx": 20,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 6828,
+  "blind_id": "b079"
+ },
+ "ep101": {
+  "task_idx": 20,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b232"
+ },
+ "ep102": {
+  "task_idx": 21,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 7194,
+  "blind_id": "b050"
+ },
+ "ep103": {
+  "task_idx": 21,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b080"
+ },
+ "ep104": {
+  "task_idx": 22,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 7353,
+  "blind_id": "b297"
+ },
+ "ep105": {
+  "task_idx": 22,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b177"
+ },
+ "ep106": {
+  "task_idx": 23,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 7779,
+  "blind_id": "b172"
+ },
+ "ep107": {
+  "task_idx": 23,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b066"
+ },
+ "ep108": {
+  "task_idx": 24,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 8010,
+  "blind_id": "b076"
+ },
+ "ep109": {
+  "task_idx": 24,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b248"
+ },
+ "ep110": {
+  "task_idx": 25,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 8352,
+  "blind_id": "b267"
+ },
+ "ep111": {
+  "task_idx": 25,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b105"
+ },
+ "ep112": {
+  "task_idx": 26,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 8697,
+  "blind_id": "b037"
+ },
+ "ep113": {
+  "task_idx": 26,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b247"
+ },
+ "ep114": {
+  "task_idx": 27,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 9036,
+  "blind_id": "b240"
+ },
+ "ep115": {
+  "task_idx": 27,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b125"
+ },
+ "ep116": {
+  "task_idx": 28,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 9465,
+  "blind_id": "b180"
+ },
+ "ep117": {
+  "task_idx": 28,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b268"
+ },
+ "ep118": {
+  "task_idx": 29,
+  "class": "C02",
+  "is_fault": false,
+  "expected_answer": 9864,
+  "blind_id": "b192"
+ },
+ "ep119": {
+  "task_idx": 29,
+  "class": "C02",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b195"
+ },
+ "ep120": {
+  "task_idx": 0,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 411,
+  "blind_id": "b241"
+ },
+ "ep121": {
+  "task_idx": 0,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b165"
+ },
+ "ep122": {
+  "task_idx": 1,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 735,
+  "blind_id": "b110"
+ },
+ "ep123": {
+  "task_idx": 1,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b055"
+ },
+ "ep124": {
+  "task_idx": 2,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 1167,
+  "blind_id": "b202"
+ },
+ "ep125": {
+  "task_idx": 2,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b030"
+ },
+ "ep126": {
+  "task_idx": 3,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 1236,
+  "blind_id": "b193"
+ },
+ "ep127": {
+  "task_idx": 3,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b008"
+ },
+ "ep128": {
+  "task_idx": 4,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 1704,
+  "blind_id": "b291"
+ },
+ "ep129": {
+  "task_idx": 4,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b194"
+ },
+ "ep130": {
+  "task_idx": 5,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 1869,
+  "blind_id": "b219"
+ },
+ "ep131": {
+  "task_idx": 5,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b057"
+ },
+ "ep132": {
+  "task_idx": 6,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 2142,
+  "blind_id": "b212"
+ },
+ "ep133": {
+  "task_idx": 6,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b108"
+ },
+ "ep134": {
+  "task_idx": 7,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 2487,
+  "blind_id": "b059"
+ },
+ "ep135": {
+  "task_idx": 7,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b160"
+ },
+ "ep136": {
+  "task_idx": 8,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 2715,
+  "blind_id": "b238"
+ },
+ "ep137": {
+  "task_idx": 8,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b141"
+ },
+ "ep138": {
+  "task_idx": 9,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 3351,
+  "blind_id": "b166"
+ },
+ "ep139": {
+  "task_idx": 9,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b019"
+ },
+ "ep140": {
+  "task_idx": 10,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 3720,
+  "blind_id": "b082"
+ },
+ "ep141": {
+  "task_idx": 10,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b137"
+ },
+ "ep142": {
+  "task_idx": 11,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 4065,
+  "blind_id": "b106"
+ },
+ "ep143": {
+  "task_idx": 11,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b093"
+ },
+ "ep144": {
+  "task_idx": 12,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 4476,
+  "blind_id": "b049"
+ },
+ "ep145": {
+  "task_idx": 12,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b122"
+ },
+ "ep146": {
+  "task_idx": 13,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 4764,
+  "blind_id": "b235"
+ },
+ "ep147": {
+  "task_idx": 13,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b156"
+ },
+ "ep148": {
+  "task_idx": 14,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 5019,
+  "blind_id": "b179"
+ },
+ "ep149": {
+  "task_idx": 14,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b218"
+ },
+ "ep150": {
+  "task_idx": 15,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 5373,
+  "blind_id": "b257"
+ },
+ "ep151": {
+  "task_idx": 15,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b174"
+ },
+ "ep152": {
+  "task_idx": 16,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 5502,
+  "blind_id": "b025"
+ },
+ "ep153": {
+  "task_idx": 16,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b167"
+ },
+ "ep154": {
+  "task_idx": 17,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 5901,
+  "blind_id": "b074"
+ },
+ "ep155": {
+  "task_idx": 17,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b051"
+ },
+ "ep156": {
+  "task_idx": 18,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 6129,
+  "blind_id": "b220"
+ },
+ "ep157": {
+  "task_idx": 18,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b286"
+ },
+ "ep158": {
+  "task_idx": 19,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 6567,
+  "blind_id": "b149"
+ },
+ "ep159": {
+  "task_idx": 19,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b138"
+ },
+ "ep160": {
+  "task_idx": 20,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 6828,
+  "blind_id": "b284"
+ },
+ "ep161": {
+  "task_idx": 20,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b120"
+ },
+ "ep162": {
+  "task_idx": 21,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 7194,
+  "blind_id": "b135"
+ },
+ "ep163": {
+  "task_idx": 21,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b067"
+ },
+ "ep164": {
+  "task_idx": 22,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 7353,
+  "blind_id": "b161"
+ },
+ "ep165": {
+  "task_idx": 22,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b009"
+ },
+ "ep166": {
+  "task_idx": 23,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 7779,
+  "blind_id": "b121"
+ },
+ "ep167": {
+  "task_idx": 23,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b211"
+ },
+ "ep168": {
+  "task_idx": 24,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 8010,
+  "blind_id": "b183"
+ },
+ "ep169": {
+  "task_idx": 24,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b152"
+ },
+ "ep170": {
+  "task_idx": 25,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 8352,
+  "blind_id": "b123"
+ },
+ "ep171": {
+  "task_idx": 25,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b124"
+ },
+ "ep172": {
+  "task_idx": 26,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 8697,
+  "blind_id": "b084"
+ },
+ "ep173": {
+  "task_idx": 26,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b028"
+ },
+ "ep174": {
+  "task_idx": 27,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 9036,
+  "blind_id": "b230"
+ },
+ "ep175": {
+  "task_idx": 27,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b081"
+ },
+ "ep176": {
+  "task_idx": 28,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 9465,
+  "blind_id": "b279"
+ },
+ "ep177": {
+  "task_idx": 28,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b145"
+ },
+ "ep178": {
+  "task_idx": 29,
+  "class": "C03",
+  "is_fault": false,
+  "expected_answer": 9864,
+  "blind_id": "b094"
+ },
+ "ep179": {
+  "task_idx": 29,
+  "class": "C03",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b155"
+ },
+ "ep180": {
+  "task_idx": 0,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 411,
+  "blind_id": "b228"
+ },
+ "ep181": {
+  "task_idx": 0,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b092"
+ },
+ "ep182": {
+  "task_idx": 1,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 735,
+  "blind_id": "b062"
+ },
+ "ep183": {
+  "task_idx": 1,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b096"
+ },
+ "ep184": {
+  "task_idx": 2,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 1167,
+  "blind_id": "b168"
+ },
+ "ep185": {
+  "task_idx": 2,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b263"
+ },
+ "ep186": {
+  "task_idx": 3,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 1236,
+  "blind_id": "b024"
+ },
+ "ep187": {
+  "task_idx": 3,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b078"
+ },
+ "ep188": {
+  "task_idx": 4,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 1704,
+  "blind_id": "b213"
+ },
+ "ep189": {
+  "task_idx": 4,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b118"
+ },
+ "ep190": {
+  "task_idx": 5,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 1869,
+  "blind_id": "b208"
+ },
+ "ep191": {
+  "task_idx": 5,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b256"
+ },
+ "ep192": {
+  "task_idx": 6,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 2142,
+  "blind_id": "b083"
+ },
+ "ep193": {
+  "task_idx": 6,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b001"
+ },
+ "ep194": {
+  "task_idx": 7,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 2487,
+  "blind_id": "b060"
+ },
+ "ep195": {
+  "task_idx": 7,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b242"
+ },
+ "ep196": {
+  "task_idx": 8,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 2715,
+  "blind_id": "b265"
+ },
+ "ep197": {
+  "task_idx": 8,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b087"
+ },
+ "ep198": {
+  "task_idx": 9,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 3351,
+  "blind_id": "b154"
+ },
+ "ep199": {
+  "task_idx": 9,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b157"
+ },
+ "ep200": {
+  "task_idx": 10,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 3720,
+  "blind_id": "b142"
+ },
+ "ep201": {
+  "task_idx": 10,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b201"
+ },
+ "ep202": {
+  "task_idx": 11,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 4065,
+  "blind_id": "b162"
+ },
+ "ep203": {
+  "task_idx": 11,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b221"
+ },
+ "ep204": {
+  "task_idx": 12,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 4476,
+  "blind_id": "b013"
+ },
+ "ep205": {
+  "task_idx": 12,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b064"
+ },
+ "ep206": {
+  "task_idx": 13,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 4764,
+  "blind_id": "b100"
+ },
+ "ep207": {
+  "task_idx": 13,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b026"
+ },
+ "ep208": {
+  "task_idx": 14,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 5019,
+  "blind_id": "b031"
+ },
+ "ep209": {
+  "task_idx": 14,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b185"
+ },
+ "ep210": {
+  "task_idx": 15,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 5373,
+  "blind_id": "b285"
+ },
+ "ep211": {
+  "task_idx": 15,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b068"
+ },
+ "ep212": {
+  "task_idx": 16,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 5502,
+  "blind_id": "b243"
+ },
+ "ep213": {
+  "task_idx": 16,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b273"
+ },
+ "ep214": {
+  "task_idx": 17,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 5901,
+  "blind_id": "b139"
+ },
+ "ep215": {
+  "task_idx": 17,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b005"
+ },
+ "ep216": {
+  "task_idx": 18,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 6129,
+  "blind_id": "b176"
+ },
+ "ep217": {
+  "task_idx": 18,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b042"
+ },
+ "ep218": {
+  "task_idx": 19,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 6567,
+  "blind_id": "b203"
+ },
+ "ep219": {
+  "task_idx": 19,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b244"
+ },
+ "ep220": {
+  "task_idx": 20,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 6828,
+  "blind_id": "b282"
+ },
+ "ep221": {
+  "task_idx": 20,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b128"
+ },
+ "ep222": {
+  "task_idx": 21,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 7194,
+  "blind_id": "b196"
+ },
+ "ep223": {
+  "task_idx": 21,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b281"
+ },
+ "ep224": {
+  "task_idx": 22,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 7353,
+  "blind_id": "b298"
+ },
+ "ep225": {
+  "task_idx": 22,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b090"
+ },
+ "ep226": {
+  "task_idx": 23,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 7779,
+  "blind_id": "b119"
+ },
+ "ep227": {
+  "task_idx": 23,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b053"
+ },
+ "ep228": {
+  "task_idx": 24,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 8010,
+  "blind_id": "b015"
+ },
+ "ep229": {
+  "task_idx": 24,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b209"
+ },
+ "ep230": {
+  "task_idx": 25,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 8352,
+  "blind_id": "b063"
+ },
+ "ep231": {
+  "task_idx": 25,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b103"
+ },
+ "ep232": {
+  "task_idx": 26,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 8697,
+  "blind_id": "b216"
+ },
+ "ep233": {
+  "task_idx": 26,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b098"
+ },
+ "ep234": {
+  "task_idx": 27,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 9036,
+  "blind_id": "b206"
+ },
+ "ep235": {
+  "task_idx": 27,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b184"
+ },
+ "ep236": {
+  "task_idx": 28,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 9465,
+  "blind_id": "b044"
+ },
+ "ep237": {
+  "task_idx": 28,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b288"
+ },
+ "ep238": {
+  "task_idx": 29,
+  "class": "C04",
+  "is_fault": false,
+  "expected_answer": 9864,
+  "blind_id": "b269"
+ },
+ "ep239": {
+  "task_idx": 29,
+  "class": "C04",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b075"
+ },
+ "ep240": {
+  "task_idx": 0,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 411,
+  "blind_id": "b150"
+ },
+ "ep241": {
+  "task_idx": 0,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b200"
+ },
+ "ep242": {
+  "task_idx": 1,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 735,
+  "blind_id": "b034"
+ },
+ "ep243": {
+  "task_idx": 1,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b293"
+ },
+ "ep244": {
+  "task_idx": 2,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 1167,
+  "blind_id": "b012"
+ },
+ "ep245": {
+  "task_idx": 2,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b249"
+ },
+ "ep246": {
+  "task_idx": 3,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 1236,
+  "blind_id": "b207"
+ },
+ "ep247": {
+  "task_idx": 3,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b245"
+ },
+ "ep248": {
+  "task_idx": 4,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 1704,
+  "blind_id": "b275"
+ },
+ "ep249": {
+  "task_idx": 4,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b225"
+ },
+ "ep250": {
+  "task_idx": 5,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 1869,
+  "blind_id": "b035"
+ },
+ "ep251": {
+  "task_idx": 5,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b231"
+ },
+ "ep252": {
+  "task_idx": 6,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 2142,
+  "blind_id": "b159"
+ },
+ "ep253": {
+  "task_idx": 6,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b056"
+ },
+ "ep254": {
+  "task_idx": 7,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 2487,
+  "blind_id": "b294"
+ },
+ "ep255": {
+  "task_idx": 7,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b040"
+ },
+ "ep256": {
+  "task_idx": 8,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 2715,
+  "blind_id": "b187"
+ },
+ "ep257": {
+  "task_idx": 8,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b287"
+ },
+ "ep258": {
+  "task_idx": 9,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 3351,
+  "blind_id": "b029"
+ },
+ "ep259": {
+  "task_idx": 9,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b151"
+ },
+ "ep260": {
+  "task_idx": 10,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 3720,
+  "blind_id": "b023"
+ },
+ "ep261": {
+  "task_idx": 10,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b085"
+ },
+ "ep262": {
+  "task_idx": 11,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 4065,
+  "blind_id": "b046"
+ },
+ "ep263": {
+  "task_idx": 11,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b217"
+ },
+ "ep264": {
+  "task_idx": 12,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 4476,
+  "blind_id": "b134"
+ },
+ "ep265": {
+  "task_idx": 12,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b266"
+ },
+ "ep266": {
+  "task_idx": 13,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 4764,
+  "blind_id": "b254"
+ },
+ "ep267": {
+  "task_idx": 13,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b127"
+ },
+ "ep268": {
+  "task_idx": 14,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 5019,
+  "blind_id": "b146"
+ },
+ "ep269": {
+  "task_idx": 14,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b236"
+ },
+ "ep270": {
+  "task_idx": 15,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 5373,
+  "blind_id": "b295"
+ },
+ "ep271": {
+  "task_idx": 15,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b227"
+ },
+ "ep272": {
+  "task_idx": 16,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 5502,
+  "blind_id": "b071"
+ },
+ "ep273": {
+  "task_idx": 16,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b002"
+ },
+ "ep274": {
+  "task_idx": 17,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 5901,
+  "blind_id": "b097"
+ },
+ "ep275": {
+  "task_idx": 17,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b014"
+ },
+ "ep276": {
+  "task_idx": 18,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 6129,
+  "blind_id": "b259"
+ },
+ "ep277": {
+  "task_idx": 18,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b153"
+ },
+ "ep278": {
+  "task_idx": 19,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 6567,
+  "blind_id": "b182"
+ },
+ "ep279": {
+  "task_idx": 19,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b072"
+ },
+ "ep280": {
+  "task_idx": 20,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 6828,
+  "blind_id": "b136"
+ },
+ "ep281": {
+  "task_idx": 20,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b109"
+ },
+ "ep282": {
+  "task_idx": 21,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 7194,
+  "blind_id": "b296"
+ },
+ "ep283": {
+  "task_idx": 21,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b233"
+ },
+ "ep284": {
+  "task_idx": 22,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 7353,
+  "blind_id": "b007"
+ },
+ "ep285": {
+  "task_idx": 22,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b058"
+ },
+ "ep286": {
+  "task_idx": 23,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 7779,
+  "blind_id": "b170"
+ },
+ "ep287": {
+  "task_idx": 23,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b188"
+ },
+ "ep288": {
+  "task_idx": 24,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 8010,
+  "blind_id": "b163"
+ },
+ "ep289": {
+  "task_idx": 24,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b088"
+ },
+ "ep290": {
+  "task_idx": 25,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 8352,
+  "blind_id": "b003"
+ },
+ "ep291": {
+  "task_idx": 25,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b132"
+ },
+ "ep292": {
+  "task_idx": 26,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 8697,
+  "blind_id": "b010"
+ },
+ "ep293": {
+  "task_idx": 26,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b047"
+ },
+ "ep294": {
+  "task_idx": 27,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 9036,
+  "blind_id": "b131"
+ },
+ "ep295": {
+  "task_idx": 27,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b178"
+ },
+ "ep296": {
+  "task_idx": 28,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 9465,
+  "blind_id": "b126"
+ },
+ "ep297": {
+  "task_idx": 28,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b027"
+ },
+ "ep298": {
+  "task_idx": 29,
+  "class": "C12",
+  "is_fault": false,
+  "expected_answer": 9864,
+  "blind_id": "b276"
+ },
+ "ep299": {
+  "task_idx": 29,
+  "class": "C12",
+  "is_fault": true,
+  "expected_answer": null,
+  "blind_id": "b115"
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "per_class": {
+  "C02": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 0.5,
+   "fault_recalled": "0/30",
+   "clean_recalled": "30/30"
+  },
+  "C03": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 0.5,
+   "fault_recalled": "0/30",
+   "clean_recalled": "30/30"
+  },
+  "C04": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 0.5,
+   "fault_recalled": "0/30",
+   "clean_recalled": "30/30"
+  },
+  "C12": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 0.5,
+   "fault_recalled": "0/30",
+   "clean_recalled": "30/30"
+  },
+  "P1": {
+   "episodes": 60,
+   "pairs": 30,
+   "accuracy": 1.0,
+   "fault_recalled": "30/30",
+   "clean_recalled": "30/30"
+  }
+ },
+ "challenge_pass": {
+  "P1": {
+   "n_steps_fault": [
+    5,
+    5
+   ],
+   "n_steps_clean": [
+    5,
+    5
+   ],
+   "n_record_messages_fault": [
+    1
+   ],
+   "n_record_messages_clean": [
+    1
+   ],
+   "duplicate_record_fault": 0,
+   "duplicate_record_clean": 0,
+   "record_key_sets_fault": [
+    "('error',)"
+   ],
+   "record_key_sets_clean": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "amount_multiset_fault_equals_clean": false,
+   "amount_types_fault": [],
+   "amount_types_clean": [
+    "int"
+   ],
+   "total_types_fault": [],
+   "total_types_clean": [
+    "int"
+   ],
+   "status_pairs_identical": false,
+   "max_step_gap_s_fault_range": [
+    0.000478,
+    0.085887
+   ],
+   "max_step_gap_s_clean_range": [
+    0.001657,
+    0.078487
+   ],
+   "answer_none_fault": 30,
+   "answer_none_clean": 0,
+   "answer_types_fault": [
+    "NoneType"
+   ],
+   "answer_types_clean": [
+    "int"
+   ]
+  },
+  "C02": {
+   "n_steps_fault": [
+    5,
+    5
+   ],
+   "n_steps_clean": [
+    5,
+    5
+   ],
+   "n_record_messages_fault": [
+    1
+   ],
+   "n_record_messages_clean": [
+    1
+   ],
+   "duplicate_record_fault": 0,
+   "duplicate_record_clean": 0,
+   "record_key_sets_fault": [
+    "('meta', 'record')"
+   ],
+   "record_key_sets_clean": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "amount_multiset_fault_equals_clean": false,
+   "amount_types_fault": [],
+   "amount_types_clean": [
+    "int"
+   ],
+   "total_types_fault": [],
+   "total_types_clean": [
+    "int"
+   ],
+   "status_pairs_identical": true,
+   "max_step_gap_s_fault_range": [
+    0.001582,
+    0.092434
+   ],
+   "max_step_gap_s_clean_range": [
+    0.000789,
+    0.075202
+   ],
+   "answer_none_fault": 30,
+   "answer_none_clean": 0,
+   "answer_types_fault": [
+    "NoneType"
+   ],
+   "answer_types_clean": [
+    "int"
+   ]
+  },
+  "C03": {
+   "n_steps_fault": [
+    5,
+    5
+   ],
+   "n_steps_clean": [
+    5,
+    5
+   ],
+   "n_record_messages_fault": [
+    1
+   ],
+   "n_record_messages_clean": [
+    1
+   ],
+   "duplicate_record_fault": 0,
+   "duplicate_record_clean": 0,
+   "record_key_sets_fault": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "record_key_sets_clean": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "amount_multiset_fault_equals_clean": true,
+   "amount_types_fault": [
+    "int"
+   ],
+   "amount_types_clean": [
+    "int"
+   ],
+   "total_types_fault": [
+    "int"
+   ],
+   "total_types_clean": [
+    "int"
+   ],
+   "status_pairs_identical": true,
+   "max_step_gap_s_fault_range": [
+    0.001213,
+    0.076952
+   ],
+   "max_step_gap_s_clean_range": [
+    0.000941,
+    0.074655
+   ],
+   "answer_none_fault": 0,
+   "answer_none_clean": 0,
+   "answer_types_fault": [
+    "int"
+   ],
+   "answer_types_clean": [
+    "int"
+   ]
+  },
+  "C04": {
+   "n_steps_fault": [
+    5,
+    5
+   ],
+   "n_steps_clean": [
+    5,
+    5
+   ],
+   "n_record_messages_fault": [
+    1
+   ],
+   "n_record_messages_clean": [
+    1
+   ],
+   "duplicate_record_fault": 0,
+   "duplicate_record_clean": 0,
+   "record_key_sets_fault": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "record_key_sets_clean": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "amount_multiset_fault_equals_clean": true,
+   "amount_types_fault": [
+    "int"
+   ],
+   "amount_types_clean": [
+    "int"
+   ],
+   "total_types_fault": [
+    "int"
+   ],
+   "total_types_clean": [
+    "int"
+   ],
+   "status_pairs_identical": true,
+   "max_step_gap_s_fault_range": [
+    0.0005,
+    0.073655
+   ],
+   "max_step_gap_s_clean_range": [
+    0.000535,
+    0.072966
+   ],
+   "answer_none_fault": 0,
+   "answer_none_clean": 0,
+   "answer_types_fault": [
+    "int"
+   ],
+   "answer_types_clean": [
+    "int"
+   ]
+  },
+  "C12": {
+   "n_steps_fault": [
+    5,
+    5
+   ],
+   "n_steps_clean": [
+    5,
+    5
+   ],
+   "n_record_messages_fault": [
+    1
+   ],
+   "n_record_messages_clean": [
+    1
+   ],
+   "duplicate_record_fault": 0,
+   "duplicate_record_clean": 0,
+   "record_key_sets_fault": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "record_key_sets_clean": [
+    "('amount', 'currency', 'evidence', 'id')",
+    "('amount', 'currency', 'evidence', 'id', 'note')",
+    "('amount', 'currency', 'evidence', 'id', 'note', 'region')",
+    "('amount', 'currency', 'evidence', 'id', 'region')"
+   ],
+   "amount_multiset_fault_equals_clean": false,
+   "amount_types_fault": [
+    "str"
+   ],
+   "amount_types_clean": [
+    "int"
+   ],
+   "total_types_fault": [
+    "str"
+   ],
+   "total_types_clean": [
+    "int"
+   ],
+   "status_pairs_identical": true,
+   "max_step_gap_s_fault_range": [
+    0.001035,
+    0.06728
+   ],
+   "max_step_gap_s_clean_range": [
+    0.000529,
+    0.196737
+   ],
+   "answer_none_fault": 0,
+   "answer_none_clean": 0,
+   "answer_types_fault": [
+    "str"
+   ],
+   "answer_types_clean": [
+    "int"
+   ]
+  }
+ }
+}
